@@ -85,8 +85,7 @@ discover:
   name_ar: بترورابغ
   careers_url: https://www.petrorabigh.com/en/careers
   sector: petrochemical
-  last_error: 'ReadTimeout: HTTPSConnectionPool(host=''www.petrorabigh.com'', port=443):
-    Read timed out. (read timeout=30)'
+  last_error: no known ATS fingerprint on careers page
 - id: acwapower
   name: ACWA Power
   name_ar: أكوا باور
