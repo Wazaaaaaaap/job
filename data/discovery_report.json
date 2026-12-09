@@ -116,8 +116,8 @@
   ],
   [
     "bahri",
-    "unreachable",
-    "ReadTimeout: HTTPSConnectionPool(host='www.bahri.sa', port=443): Read "
+    "no-ats",
+    ""
   ],
   [
     "aramex_sa",
@@ -236,8 +236,8 @@
   ],
   [
     "mobily",
-    "no-ats",
-    ""
+    "unreachable",
+    "ConnectionError: HTTPSConnectionPool(host='www.mobily.com.sa', port=44"
   ],
   [
     "zain_sa",

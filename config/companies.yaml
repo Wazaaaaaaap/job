@@ -187,8 +187,7 @@ discover:
   name_ar: البحري
   careers_url: https://www.bahri.sa/careers/
   sector: logistics
-  last_error: 'ReadTimeout: HTTPSConnectionPool(host=''www.bahri.sa'', port=443):
-    Read timed out. (read timeout=30)'
+  last_error: no known ATS fingerprint on careers page
 - id: aramex_sa
   name: Aramex Saudi
   name_ar: أرامكس
@@ -337,7 +336,8 @@ discover:
   name_ar: موبايلي
   careers_url: https://www.mobily.com.sa/en/careers
   sector: telecom
-  last_error: no known ATS fingerprint on careers page
+  last_error: 'ConnectionError: HTTPSConnectionPool(host=''www.mobily.com.sa'', port=443):
+    Max retries exceeded with url: /en/careers (Caused by NewConnectionError("HTTPSConnection(host=''www.mobily.com.sa'', '
 - id: zain_sa
   name: Zain KSA
   name_ar: زين السعودية
