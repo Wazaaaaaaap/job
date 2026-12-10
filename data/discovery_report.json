@@ -36,8 +36,8 @@
   ],
   [
     "petrorabigh",
-    "no-ats",
-    ""
+    "unreachable",
+    "ConnectTimeout: HTTPSConnectionPool(host='www.petrorabigh.com', port=4"
   ],
   [
     "acwapower",
@@ -236,8 +236,8 @@
   ],
   [
     "mobily",
-    "unreachable",
-    "ConnectionError: HTTPSConnectionPool(host='www.mobily.com.sa', port=44"
+    "no-ats",
+    ""
   ],
   [
     "zain_sa",
