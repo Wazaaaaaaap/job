@@ -73,7 +73,9 @@ discover:
   name_ar: المتقدمة للبتروكيماويات
   careers_url: https://www.apc.com.sa/careers
   sector: petrochemical
-  last_error: no known ATS fingerprint on careers page
+  last_error: 'ConnectionError: HTTPSConnectionPool(host=''www.apc.com.sa'', port=443):
+    Max retries exceeded with url: /careers (Caused by NameResolutionError("HTTPSConnection(host=''www.apc.com.sa'',
+    port=443'
 - id: yansab
   name: Yansab
   name_ar: ينساب
