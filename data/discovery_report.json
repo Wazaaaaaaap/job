@@ -266,8 +266,8 @@
   ],
   [
     "kfshrc",
-    "no-ats",
-    ""
+    "unreachable",
+    "ConnectionError: HTTPSConnectionPool(host='www.kfshrc.edu.sa', port=44"
   ],
   [
     "dr_sulaiman",
