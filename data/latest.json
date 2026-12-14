@@ -1,8 +1,17 @@
 {
  "notice": null,
- "generated_at": "2026-12-13T19:29:54+00:00",
+ "generated_at": "2026-12-14T21:29:35+00:00",
  "jobs": [],
  "runs": [
+  {
+   "id": 110,
+   "started_at": "2026-12-14T21:24:28+00:00",
+   "finished_at": "2026-12-14T21:29:35+00:00",
+   "collected": 0,
+   "new": 0,
+   "errors": "{\"ROSHN\": \"RuntimeError: request failed after 3 attempts: GET https://fa-epph-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions -> HTTPError: 403 Client Error: Forbidden for url: https://fa-epph-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2Coffset%3D0%2CsortBy%3DPOSTING_DATES_DESC\"}",
+   "per_source": "{\"almarai\": 0, \"Public Investment Fund\": 0, \"ROSHN\": 0, \"jadarat\": 0, \"sabbar\": 0, \"taqat\": 0, \"bayt\": 0, \"gulftalent\": 0, \"tanqeeb\": 0, \"wadhefa\": 0}"
+  },
   {
    "id": 109,
    "started_at": "2026-12-13T19:24:45+00:00",
@@ -115,15 +124,6 @@
    "id": 97,
    "started_at": "2026-11-30T15:59:00+00:00",
    "finished_at": "2026-11-30T16:04:15+00:00",
-   "collected": 0,
-   "new": 0,
-   "errors": "{\"ROSHN\": \"RuntimeError: request failed after 3 attempts: GET https://fa-epph-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions -> HTTPError: 403 Client Error: Forbidden for url: https://fa-epph-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2Coffset%3D0%2CsortBy%3DPOSTING_DATES_DESC\"}",
-   "per_source": "{\"almarai\": 0, \"Public Investment Fund\": 0, \"ROSHN\": 0, \"jadarat\": 0, \"sabbar\": 0, \"taqat\": 0, \"bayt\": 0, \"gulftalent\": 0, \"tanqeeb\": 0, \"wadhefa\": 0}"
-  },
-  {
-   "id": 96,
-   "started_at": "2026-11-29T13:42:07+00:00",
-   "finished_at": "2026-11-29T13:47:19+00:00",
    "collected": 0,
    "new": 0,
    "errors": "{\"ROSHN\": \"RuntimeError: request failed after 3 attempts: GET https://fa-epph-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions -> HTTPError: 403 Client Error: Forbidden for url: https://fa-epph-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2Coffset%3D0%2CsortBy%3DPOSTING_DATES_DESC\"}",
@@ -1070,7 +1070,7 @@
     "name_ar": "البحري",
     "careers_url": "https://www.bahri.sa/careers/",
     "sector": "logistics",
-    "last_error": "no known ATS fingerprint on careers page"
+    "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.bahri.sa', port=443): Read timed out. (read timeout=30)"
    },
    {
     "id": "aramex_sa",
@@ -1310,7 +1310,7 @@
     "name_ar": "مستشفى الملك فيصل التخصصي",
     "careers_url": "https://www.kfshrc.edu.sa/en/home/careers",
     "sector": "healthcare",
-    "last_error": "ConnectionError: HTTPSConnectionPool(host='www.kfshrc.edu.sa', port=443): Max retries exceeded with url: /en/home/careers (Caused by NameResolutionError(\"HTTPSConnection(host='www.kfshrc.edu"
+    "last_error": "no known ATS fingerprint on careers page"
    },
    {
     "id": "dr_sulaiman",

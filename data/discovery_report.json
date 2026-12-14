@@ -116,8 +116,8 @@
   ],
   [
     "bahri",
-    "no-ats",
-    ""
+    "unreachable",
+    "ReadTimeout: HTTPSConnectionPool(host='www.bahri.sa', port=443): Read "
   ],
   [
     "aramex_sa",
@@ -266,8 +266,8 @@
   ],
   [
     "kfshrc",
-    "unreachable",
-    "ConnectionError: HTTPSConnectionPool(host='www.kfshrc.edu.sa', port=44"
+    "no-ats",
+    ""
   ],
   [
     "dr_sulaiman",

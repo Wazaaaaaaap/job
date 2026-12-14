@@ -188,7 +188,8 @@ discover:
   name_ar: البحري
   careers_url: https://www.bahri.sa/careers/
   sector: logistics
-  last_error: no known ATS fingerprint on careers page
+  last_error: 'ReadTimeout: HTTPSConnectionPool(host=''www.bahri.sa'', port=443):
+    Read timed out. (read timeout=30)'
 - id: aramex_sa
   name: Aramex Saudi
   name_ar: أرامكس
@@ -377,8 +378,7 @@ discover:
   name_ar: مستشفى الملك فيصل التخصصي
   careers_url: https://www.kfshrc.edu.sa/en/home/careers
   sector: healthcare
-  last_error: 'ConnectionError: HTTPSConnectionPool(host=''www.kfshrc.edu.sa'', port=443):
-    Max retries exceeded with url: /en/home/careers (Caused by NameResolutionError("HTTPSConnection(host=''www.kfshrc.edu'
+  last_error: no known ATS fingerprint on careers page
 - id: dr_sulaiman
   name: Dr. Sulaiman Al Habib
   name_ar: د. سليمان الحبيب
