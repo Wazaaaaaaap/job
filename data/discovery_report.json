@@ -116,8 +116,8 @@
   ],
   [
     "bahri",
-    "unreachable",
-    "ReadTimeout: HTTPSConnectionPool(host='www.bahri.sa', port=443): Read "
+    "no-ats",
+    ""
   ],
   [
     "aramex_sa",
