@@ -36,8 +36,8 @@
   ],
   [
     "petrorabigh",
-    "unreachable",
-    "ConnectTimeout: HTTPSConnectionPool(host='www.petrorabigh.com', port=4"
+    "no-ats",
+    ""
   ],
   [
     "acwapower",

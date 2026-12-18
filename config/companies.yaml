@@ -85,8 +85,7 @@ discover:
   name_ar: بترورابغ
   careers_url: https://www.petrorabigh.com/en/careers
   sector: petrochemical
-  last_error: 'ConnectTimeout: HTTPSConnectionPool(host=''www.petrorabigh.com'', port=443):
-    Max retries exceeded with url: /en/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.petrorabigh.co'
+  last_error: no known ATS fingerprint on careers page
 - id: acwapower
   name: ACWA Power
   name_ar: أكوا باور
