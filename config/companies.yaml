@@ -73,7 +73,9 @@ discover:
   name_ar: المتقدمة للبتروكيماويات
   careers_url: https://www.apc.com.sa/careers
   sector: petrochemical
-  last_error: no known ATS fingerprint on careers page
+  last_error: 'ConnectionError: HTTPSConnectionPool(host=''www.apc.com.sa'', port=443):
+    Max retries exceeded with url: /careers (Caused by NameResolutionError("HTTPSConnection(host=''www.apc.com.sa'',
+    port=443'
 - id: yansab
   name: Yansab
   name_ar: ينساب
@@ -384,7 +386,7 @@ discover:
   sector: healthcare
   last_error: 'ConnectTimeout: HTTPSConnectionPool(host=''hmg.com'', port=443): Max
     retries exceeded with url: /en/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host=''hmg.com'',
-    port=443) at 0x7f167'
+    port=443) at 0x7f0a0'
 - id: mouwasat
   name: Mouwasat Medical
   name_ar: المواساة
@@ -396,9 +398,7 @@ discover:
   name_ar: ساسرف
   careers_url: https://www.sasref.com.sa/careers
   sector: energy
-  last_error: 'ConnectTimeout: HTTPSConnectionPool(host=''www.sasref.com.sa'', port=443):
-    Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.sasref.com.sa'',
-    por'
+  last_error: no known ATS fingerprint on careers page
 - id: jazan_city
   name: Jazan City for Primary and Downstream Industries
   name_ar: مدينة جازان للصناعات الأساسية
