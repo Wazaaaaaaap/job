@@ -26,8 +26,8 @@
   ],
   [
     "advanced",
-    "unreachable",
-    "ConnectionError: HTTPSConnectionPool(host='www.apc.com.sa', port=443):"
+    "no-ats",
+    ""
   ],
   [
     "yansab",
@@ -252,7 +252,7 @@
   [
     "snb",
     "unreachable",
-    "SSLError: HTTPSConnectionPool(host='www.alahli.com', port=443): Max re"
+    "ConnectTimeout: HTTPSConnectionPool(host='www.alahli.com', port=443): "
   ],
   [
     "elm",
