@@ -21,8 +21,8 @@
   ],
   [
     "tasnee",
-    "unreachable",
-    "SSLError: HTTPSConnectionPool(host='www.tasnee.com', port=443): Max re"
+    "no-ats",
+    ""
   ],
   [
     "advanced",
@@ -186,8 +186,8 @@
   ],
   [
     "alsaif",
-    "no-ats",
-    ""
+    "unreachable",
+    "ConnectionError: HTTPSConnectionPool(host='alsaifgallery.com', port=44"
   ],
   [
     "alfanar",
@@ -281,8 +281,8 @@
   ],
   [
     "sasref",
-    "no-ats",
-    ""
+    "unreachable",
+    "ConnectTimeout: HTTPSConnectionPool(host='www.sasref.com.sa', port=443"
   ],
   [
     "jazan_city",

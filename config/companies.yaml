@@ -65,9 +65,7 @@ discover:
   name_ar: التصنيع
   careers_url: https://www.tasnee.com/en/careers
   sector: petrochemical
-  last_error: 'SSLError: HTTPSConnectionPool(host=''www.tasnee.com'', port=443): Max
-    retries exceeded with url: /en/careers (Caused by SSLError(SSLCertVerificationError(1,
-    ''[SSL: CERTIFICATE_VERIFY_FAILED] c'
+  last_error: no known ATS fingerprint on careers page
 - id: advanced
   name: Advanced Petrochemical
   name_ar: المتقدمة للبتروكيماويات
@@ -273,7 +271,8 @@ discover:
   name_ar: السيف غاليري
   careers_url: https://alsaifgallery.com/careers
   sector: retail
-  last_error: no known ATS fingerprint on careers page
+  last_error: 'ConnectionError: HTTPSConnectionPool(host=''alsaifgallery.com'', port=443):
+    Read timed out.'
 - id: alfanar
   name: Alfanar
   name_ar: الفنار
@@ -383,7 +382,7 @@ discover:
   sector: healthcare
   last_error: 'ConnectTimeout: HTTPSConnectionPool(host=''hmg.com'', port=443): Max
     retries exceeded with url: /en/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host=''hmg.com'',
-    port=443) at 0x7fef5'
+    port=443) at 0x7f316'
 - id: mouwasat
   name: Mouwasat Medical
   name_ar: المواساة
@@ -395,7 +394,9 @@ discover:
   name_ar: ساسرف
   careers_url: https://www.sasref.com.sa/careers
   sector: energy
-  last_error: no known ATS fingerprint on careers page
+  last_error: 'ConnectTimeout: HTTPSConnectionPool(host=''www.sasref.com.sa'', port=443):
+    Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.sasref.com.sa'',
+    por'
 - id: jazan_city
   name: Jazan City for Primary and Downstream Industries
   name_ar: مدينة جازان للصناعات الأساسية
