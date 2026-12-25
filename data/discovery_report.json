@@ -171,8 +171,8 @@
   ],
   [
     "bindawood",
-    "no-ats",
-    ""
+    "unreachable",
+    "ConnectTimeout: HTTPSConnectionPool(host='www.bindawoodholding.com', p"
   ],
   [
     "jarir",
@@ -186,8 +186,8 @@
   ],
   [
     "alsaif",
-    "unreachable",
-    "ConnectionError: HTTPSConnectionPool(host='alsaifgallery.com', port=44"
+    "no-ats",
+    ""
   ],
   [
     "alfanar",

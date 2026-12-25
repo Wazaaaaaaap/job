@@ -253,7 +253,8 @@ discover:
   name_ar: بن داود
   careers_url: https://www.bindawoodholding.com/careers
   sector: retail
-  last_error: no known ATS fingerprint on careers page
+  last_error: 'ConnectTimeout: HTTPSConnectionPool(host=''www.bindawoodholding.com'',
+    port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.bindawoodhol'
 - id: jarir
   name: Jarir Bookstore
   name_ar: جرير
@@ -271,8 +272,7 @@ discover:
   name_ar: السيف غاليري
   careers_url: https://alsaifgallery.com/careers
   sector: retail
-  last_error: 'ConnectionError: HTTPSConnectionPool(host=''alsaifgallery.com'', port=443):
-    Read timed out.'
+  last_error: no known ATS fingerprint on careers page
 - id: alfanar
   name: Alfanar
   name_ar: الفنار
@@ -382,7 +382,7 @@ discover:
   sector: healthcare
   last_error: 'ConnectTimeout: HTTPSConnectionPool(host=''hmg.com'', port=443): Max
     retries exceeded with url: /en/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host=''hmg.com'',
-    port=443) at 0x7f316'
+    port=443) at 0x7ffa8'
 - id: mouwasat
   name: Mouwasat Medical
   name_ar: المواساة
