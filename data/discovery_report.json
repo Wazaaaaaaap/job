@@ -171,8 +171,8 @@
   ],
   [
     "bindawood",
-    "unreachable",
-    "ConnectTimeout: HTTPSConnectionPool(host='www.bindawoodholding.com', p"
+    "no-ats",
+    ""
   ],
   [
     "jarir",
